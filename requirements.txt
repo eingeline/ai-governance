@@ -1,0 +1,11 @@
+streamlit>=1.36,<2
+chromadb>=0.5,<2
+sentence-transformers>=3,<6
+PyMuPDF>=1.24,<2
+pydantic>=2,<3
+openai>=1.40,<3
+python-dotenv>=1,<2
+pandas>=2,<3
+plotly>=5,<7
+pytest>=8,<10
+requests>=2,<3

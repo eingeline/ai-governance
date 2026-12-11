@@ -1,0 +1,1 @@
+Assess the system using supplied NIST context. Provide preliminary findings and cite source IDs. Return JSON matching the schema.
